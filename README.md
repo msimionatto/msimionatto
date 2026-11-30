@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0057FF&height=220&section=header&text=Marcos%20Simionatto&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Web%20Designer%20%7C%20Game%20Dev%20%7C%20Tech%20Entrepreneur&descAlignY=60&descSize=15&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=006400&height=220&section=header&text=Marcos%20Simionatto&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Developer%20%7C%20Web%20Designer%20%7C%20Game%20Dev%20%7C%20Tech%20Entrepreneur&descAlignY=60&descSize=15&animation=fadeIn" width="100%" />
 
 </div>
 
@@ -14,11 +15,11 @@
 
 <div align="center">
 
-[![Profile Views](https://komarev.com/ghpvc/?username=msimionatto&label=PROFILE+VIEWS&color=0057FF&style=flat-square)](https://github.com/msimionatto)
- · 
-[![GitHub followers](https://img.shields.io/github/followers/msimionatto?label=FOLLOWERS&style=flat-square&color=0057FF)](https://github.com/msimionatto)
- · 
-[![GitHub stars](https://img.shields.io/github/stars/msimionatto?label=STARS&style=flat-square&color=0057FF)](https://github.com/msimionatto)
+[![Profile Views](https://komarev.com/ghpvc/?username=msimionatto&label=PROFILE+VIEWS&color=006400&style=flat-square)](https://github.com/msimionatto)
+·
+[![GitHub followers](https://img.shields.io/github/followers/msimionatto?label=FOLLOWERS&style=flat-square&color=006400)](https://github.com/msimionatto)
+·
+[![GitHub stars](https://img.shields.io/github/stars/msimionatto?label=STARS&style=flat-square&color=006400)](https://github.com/msimionatto)
 
 </div>
 
@@ -49,8 +50,8 @@ const marcos = {
 };
 ```
 
-Apaixonado por tecnologia e pelo desenvolvimento de soluções digitais.
-Atuo com **Full Stack**, do back ao front, da lógica ao design.
+Apaixonado por tecnologia e pelo desenvolvimento de soluções digitais.  
+Atuo com **Full Stack**, do back ao front, da lógica ao design.  
 Também desenvolvo para **mobile**, **games** e crio identidades visuais completas.
 
 <br clear="right"/>
@@ -61,11 +62,11 @@ Também desenvolvo para **mobile**, **games** e crio identidades visuais complet
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-0057FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msimionatto)
-[![Instagram](https://img.shields.io/badge/Instagram-0057FF?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/msimionatto)
-[![Spotify](https://img.shields.io/badge/Spotify-0057FF?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31swsilrzava4ixwitanzurkp7fi)
-[![Steam](https://img.shields.io/badge/Steam-0057FF?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561199880319528/)
-[![Email](https://img.shields.io/badge/Email-0057FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@provedor.com)
+[![GitHub](https://img.shields.io/badge/GitHub-006400?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msimionatto)
+[![Instagram](https://img.shields.io/badge/Instagram-006400?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/msimionatto)
+[![Spotify](https://img.shields.io/badge/Spotify-006400?style=for-the-badge&logo=spotify&logoColor=white)](https://open.spotify.com/user/31swsilrzava4ixwitanzurkp7fi)
+[![Steam](https://img.shields.io/badge/Steam-006400?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/profiles/76561199880319528/)
+[![Email](https://img.shields.io/badge/Email-006400?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@provedor.com)
 
 </div>
 
@@ -83,42 +84,42 @@ Também desenvolvo para **mobile**, **games** e crio identidades visuais complet
 
 **🌐 Frontend & Mobile**
 
-![HTML5](https://img.shields.io/badge/HTML5-0057FF?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-0057FF?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-0057FF?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0057FF?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-0057FF?style=flat-square&logo=react&logoColor=white)
-![Android](https://img.shields.io/badge/Android-0057FF?style=flat-square&logo=android&logoColor=white)
-![iOS](https://img.shields.io/badge/iOS-0057FF?style=flat-square&logo=apple&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-006400?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-006400?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-006400?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-006400?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-006400?style=flat-square&logo=react&logoColor=white)
+![Android](https://img.shields.io/badge/Android-006400?style=flat-square&logo=android&logoColor=white)
+![iOS](https://img.shields.io/badge/iOS-006400?style=flat-square&logo=apple&logoColor=white)
 
 **⚙️ Backend & Database**
 
-![Node.js](https://img.shields.io/badge/Node.js-0057FF?style=flat-square&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-0057FF?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-0057FF?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-0057FF?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-0057FF?style=flat-square&logo=cplusplus&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-0057FF?style=flat-square&logo=mysql&logoColor=white)
-![XAMPP](https://img.shields.io/badge/XAMPP-0057FF?style=flat-square&logo=xampp&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-006400?style=flat-square&logo=node.js&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-006400?style=flat-square&logo=php&logoColor=white)
+![Python](https://img.shields.io/badge/Python-006400?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-006400?style=flat-square&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-006400?style=flat-square&logo=cplusplus&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-006400?style=flat-square&logo=mysql&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-006400?style=flat-square&logo=xampp&logoColor=white)
 
 **🎮 Game Dev**
 
-![Unity](https://img.shields.io/badge/Unity-0057FF?style=flat-square&logo=unity&logoColor=white)
-![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-0057FF?style=flat-square&logo=unrealengine&logoColor=white)
+![Unity](https://img.shields.io/badge/Unity-006400?style=flat-square&logo=unity&logoColor=white)
+![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-006400?style=flat-square&logo=unrealengine&logoColor=white)
 
 **🎨 Design & Edição**
 
-![Figma](https://img.shields.io/badge/Figma-0057FF?style=flat-square&logo=figma&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-0057FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Illustrator](https://img.shields.io/badge/Illustrator-0057FF?style=flat-square&logo=adobeillustrator&logoColor=white)
-![Vegas Pro](https://img.shields.io/badge/Vegas%20Pro-0057FF?style=flat-square&logo=vegascreativesoftware&logoColor=white)
-![CapCut](https://img.shields.io/badge/CapCut-0057FF?style=flat-square&logo=capcut&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-006400?style=flat-square&logo=figma&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-006400?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Illustrator](https://img.shields.io/badge/Illustrator-006400?style=flat-square&logo=adobeillustrator&logoColor=white)
+![Vegas Pro](https://img.shields.io/badge/Vegas%20Pro-006400?style=flat-square&logo=vegascreativesoftware&logoColor=white)
+![CapCut](https://img.shields.io/badge/CapCut-006400?style=flat-square&logo=capcut&logoColor=white)
 
 **🛠️ Ferramentas**
 
-![VS Code](https://img.shields.io/badge/VS%20Code-0057FF?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Android Studio](https://img.shields.io/badge/Android%20Studio-0057FF?style=flat-square&logo=androidstudio&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-0057FF?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-006400?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android%20Studio-006400?style=flat-square&logo=androidstudio&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-006400?style=flat-square&logo=github&logoColor=white)
 
 </div>
 
@@ -148,7 +149,7 @@ Também desenvolvo para **mobile**, **games** e crio identidades visuais complet
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com/?user=msimionatto&theme=dark&hide_border=true&background=0057FF&stroke=0042BF&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=CCE0FF&currStreakNum=FFFFFF&sideNums=FFFFFF" />
+<img src="https://streak-stats.demolab.com/?user=msimionatto&theme=dark&hide_border=true&background=006400&stroke=003B1F&ring=FFFFFF&fire=90EE90&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=90EE90&currStreakNum=FFFFFF&sideNums=FFFFFF" />
 
 </div>
 
@@ -182,7 +183,7 @@ Também desenvolvo para **mobile**, **games** e crio identidades visuais complet
 
 <br><br>
 
-[![Ver Repositórios](https://img.shields.io/badge/▶%20VER%20TODOS%20OS%20REPOSITÓRIOS-0057FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msimionatto?tab=repositories)
+[![Ver Repositórios](https://img.shields.io/badge/▶%20VER%20TODOS%20OS%20REPOSITÓRIOS-006400?style=for-the-badge&logo=github&logoColor=white)](https://github.com/msimionatto?tab=repositories)
 
 </div>
 
@@ -200,7 +201,7 @@ Também desenvolvo para **mobile**, **games** e crio identidades visuais complet
 
 <br>
 
-[![Entre em Contato](https://img.shields.io/badge/▶%20ENTRE%20EM%20CONTATO-0057FF?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@provedor.com)
+[![Entre em Contato](https://img.shields.io/badge/▶%20ENTRE%20EM%20CONTATO-006400?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu-email@provedor.com)
 
 <br>
 
@@ -212,8 +213,8 @@ Também desenvolvo para **mobile**, **games** e crio identidades visuais complet
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0057FF&height=130&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=006400&height=130&section=footer" width="100%" />
 
-<sub>© 2026 Marcos Vinicius Zanela Simionatto  ·  DESENVOLVIMENTO · DESIGN · TECNOLOGIA · CRIATIVIDADE</sub>
+<sub>© 2026 Marcos Vinicius Zanela Simionatto · DESENVOLVIMENTO · DESIGN · TECNOLOGIA · CRIATIVIDADE</sub>
 
 </div>
